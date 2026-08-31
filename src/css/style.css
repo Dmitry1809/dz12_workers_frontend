@@ -1,0 +1,41 @@
+/* Базовые стили */
+#container {
+  max-width: 400px;
+  margin: 50px auto;
+  padding: 20px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+}
+
+/* Управление отображением состояний */
+.skeleton-wrapper, .content-wrapper, .error-wrapper { display: none; }
+.state-loading .skeleton-wrapper { display: block; }
+.state-success .content-wrapper { display: block; }
+.state-error .error-wrapper { display: block; }
+
+/* Эффект скелетона (блик) */
+.skeleton-avatar, .skeleton-text {
+  background: linear-gradient(90deg, #f0f0f0 25%, #e0e0e0 50%, #f0f0f0 75%);
+  background-size: 200% 100%;
+  animation: loading 1.5s infinite;
+}
+
+.skeleton-avatar {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  margin-bottom: 15px;
+}
+
+.skeleton-text {
+  height: 15px;
+  margin-bottom: 10px;
+  border-radius: 4px;
+}
+.skeleton-text.line-1 { width: 80%; }
+.skeleton-text.line-2 { width: 60%; }
+
+@keyframes loading {
+  0% { background-position: 200% 0; }
+  100% { background-position: -200% 0; }
+}

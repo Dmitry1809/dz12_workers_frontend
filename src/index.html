@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Loading Styling</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="container" class="state-loading">
+    <!-- Скелетон (показывается при .state-loading) -->
+    <div class="skeleton-wrapper">
+      <div class="skeleton-avatar"></div>
+      <div class="skeleton-text line-1"></div>
+      <div class="skeleton-text line-2"></div>
+    </div>
+
+    <!-- Реальный контент (показывается при .state-success) -->
+    <div class="content-wrapper">
+      <img id="avatar" src="" alt="Avatar" style="display:none;">
+      <h2 id="title"></h2>
+      <p id="description"></p>
+    </div>
+
+    <!-- Ошибка (показывается при .state-error) -->
+    <div class="error-wrapper">
+      <p>Не удалось загрузить данные. Проверьте подключение к интернету.</p>
+      <button id="retry-btn">Повторить попытку</button>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
